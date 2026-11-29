@@ -56,9 +56,9 @@ Output: []
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 90.87%)  
-**Memory:** 46.8 MB (beats 28.58%)  
-**Submitted:** 2026-11-26T17:38:12.707Z  
+**Runtime:** 3 ms (beats 83.02%)  
+**Memory:** 46.5 MB (beats 50.14%)  
+**Submitted:** 2026-11-29T16:02:23.477Z  
 
 ```java
 /**
